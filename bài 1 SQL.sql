@@ -1,0 +1,8 @@
+
+CREATE DATABASE Company_DB;
+USE Company_DB;
+CREATE TABLE Nhan_vien(
+ Employee_id INT PRIMARY KEY AUTO_INCREMENT,
+ First_name VARCHAR(50),
+ Ho VARCHAR(50)
+);
